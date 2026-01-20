@@ -1,0 +1,35 @@
+{
+  "name": "qbo-sync-service",
+  "version": "1.0.0",
+  "description": "QuickBooks Online integration service for syncing Customers and Invoices",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "connect": "ts-node src/connect.ts",
+    "server": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "quickbooks",
+    "qbo",
+    "integration",
+    "sync"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.3",
+    "pino": "^8.19.0",
+    "pino-pretty": "^10.3.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.16",
+    "@types/node-cron": "^3.0.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
